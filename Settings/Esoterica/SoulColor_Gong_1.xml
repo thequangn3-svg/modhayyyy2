@@ -1,0 +1,335 @@
+<Esotericas><List>
+
+	<Esoterica Name="SoulColor_QiCaiXinFa1">
+		<DisplayName>Tâm Pháp Ba Màu</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>1</Difficulty>
+		<Desc>Giới thiệu về thung lũng ánh sáng rực rỡ nhiều màu sắc。</Desc>
+		<GLevel>Qi</GLevel>
+		<Element>None</Element>
+		<Type>Gong</Type>
+		<EffectDesc>[size=14][color=#D06508]Tăng thuộc tính 0.5 điểm 
+Tăng tiềm năng 1 
+Tăng Tốc độ Hồi phục Khí 
+Tăng đáng kể giới hạn Khí tối đa 
+Học được bí thuật: 
+Bạch Linh Kiếm[/color][/size]</EffectDesc>
+		<Modifier>SoulColor_QiCaiXinFa1</Modifier>
+		<Fabaos>
+			<li>MiBaoFormula_BaiLingZhanXianSword</li>
+		</Fabaos>
+	</Esoterica>
+	
+		<Esoterica Name="SoulColor_QiCaiXinFa2">
+		<DisplayName>Tâm Pháp Sắc Màu</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>1</Difficulty>
+		<Desc>Tâm pháp Nâng cao của Thung lũng Lưu Ly Đầy Màu Sắc。</Desc>
+		<GLevel>Dan1</GLevel>
+		<Element>None</Element>
+		<Type>Gong</Type>
+		<EffectDesc>[size=14][color=#D06508]Tăng thuộc tính 1 điểm 
+Tăng tiềm năng 2 
+Tăng Tốc độ Hồi phục Khí 
+Tăng đáng kể giới hạn Khí tối đa 
+Học được bí bảo: 
+Thần Nông Đỉnh[/color][/size]</EffectDesc>
+		<Modifier>SoulColor_QiCaiXinFa2</Modifier>
+		<Fabaos>
+			<li>MiBaoFormula_ShenNongDing</li>
+		</Fabaos>
+	</Esoterica>
+	
+	<Esoterica Name="SoulColor_QiCaiXinFa3">
+		<DisplayName>Tâm Pháp Sắc Màu</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>1</Difficulty>
+		<Desc>Tâm pháp tối thượng truyền lại của Thung lũng Lưu Ly Đầy Màu Sắc。</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>None</Element>
+		<Type>Gong</Type>
+		<EffectDesc>[size=14][color=#D06508]Tăng thuộc tính 1.5 điểm 
+Tăng tiềm năng 3 
+Tăng Tốc độ Hồi phục Khí 
+Tăng đáng kể giới hạn Khí tối đa 
+Học được bí thuật: 
+Ngũ Độc Kiếm[/color][/size]</EffectDesc>
+		<Modifier>SoulColor_QiCaiXinFa3</Modifier>
+		<Fabaos>
+			<li>MiBaoFormula_WuDuZhuXianSword</li>
+		</Fabaos>
+	</Esoterica>
+
+	<Esoterica Name="SoulColor_QiCaiMiXinZou1">
+		<DisplayName>Nguyền Rủa Buồn Ngủ</DisplayName>
+		<Icon>res/Sprs/ui/icon_zhandoufashu</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>2</Difficulty>
+		<Desc>Dùng tâm trí để làm bối rối tinh thần, giảm thành tựu tu luyện。</Desc>
+		<GLevel>Qi</GLevel>
+		<Element>None</Element>
+		<Type>Gong</Type>
+		<EffectDesc>[size=14][color=#D06508]Giảm Thành tựu 15[/color][/size]</EffectDesc>
+		<Modifier>SoulColor_QiCaiMiXinZou1</Modifier>
+	</Esoterica>
+	
+	<Esoterica Name="SoulColor_QiCaiMiXinZou2">
+		<DisplayName>Phép Ly Tâm</DisplayName>
+		<Icon>res/Sprs/ui/icon_zhandoufashu</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>2</Difficulty>
+		<Desc>Dùng tâm trí để nghi ngờ tinh thần của chính mình, giảm thành tựu tu luyện。</Desc>
+		<GLevel>Dan1</GLevel>
+		<Element>None</Element>
+		<Type>Gong</Type>
+		<EffectDesc>[size=14][color=#D06508]Giảm Thành tựu 35[/color][/size]</EffectDesc>
+		<Modifier>SoulColor_QiCaiMiXinZou2</Modifier>
+	</Esoterica>
+	
+	<Esoterica Name="SoulColor_QiCaiMiXinZou3">
+		<DisplayName>Ám Ảnh</DisplayName>
+		<Icon>res/Sprs/ui/icon_zhandoufashu</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>2</Difficulty>
+		<Desc>Dùng tâm trí để lừa dối bản thân, giảm thành tựu tu luyện。</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>None</Element>
+		<Type>Gong</Type>
+		<EffectDesc>[size=14][color=#D06508]Giảm Thành tựu 50[/color][/size]</EffectDesc>
+		<Modifier>SoulColor_QiCaiMiXinZou3</Modifier>
+	</Esoterica>
+
+	<Esoterica Name="SoulColor_XinYanZhou">
+		<DisplayName>Lời Nguyền Mắt Tâm Hồn</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>1</Difficulty>
+		<Desc>Phép thuật nhập môn của thung lũng lưu ly đầy màu sắc có thể mở mắt tâm hồn của bạn</Desc>
+		<GLevel>Qi</GLevel>
+		<Element>Shui</Element>
+		<Type>Gong</Type>
+		<EffectDesc>. 
+[size=14][color=#D06508]Tăng Tốc độ Hồi phục Khí 
+Tăng đáng kể giới hạn Khí tối đa [/color][/size]</EffectDesc>
+		<Modifier>SoulColor_XinYanZhou</Modifier>
+	</Esoterica>
+
+	<Esoterica Name="SoulColor_YangShengFa">
+		<DisplayName>Phép Tái Tạo</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>5</Difficulty>
+		<Desc>Thung lũng lưu ly đầy màu sắc truyền lại kỹ thuật dưỡng sinh, hấp thụ khí của trời đất để bổ sung sinh lực。</Desc>
+		<GLevel>Qi</GLevel>
+		<Element>Mu</Element>
+		<Type>Gong</Type>
+		<EffectDesc>[size=14][color=#D06508]Tăng tuổi thọ 
+Cải thiện tốc độ tu luyện 
+Cải thiện hiệu suất hấp thụ khí 
+Tăng Tốc độ Hồi phục Khí[/color][/size]</EffectDesc>
+		<Modifier>SoulColor_YangShengFa</Modifier>
+	</Esoterica>
+
+	<Esoterica Name="SoulColor_QiCaiLiuGuangZhen">
+		<DisplayName>Trận Pháp Ánh Sáng Màu Sắc</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>5</Difficulty>
+		<Desc>Trận pháp bảo vệ thung lũng lưu ly đầy màu sắc。</Desc>
+		<GLevel>Qi</GLevel>
+		<Element>None</Element>
+		<Type>Gong</Type>
+		<EffectDesc>[size=14][color=#D06508]Học Trận Pháp: Trận Pháp Ánh Sáng Màu Sắc[/color][/size]</EffectDesc>
+		<Modifier>SoulColor_YangShengFa</Modifier>
+		<ZhenNodes>
+			<li>SoulColor_QiCaiLiuGuangZhen</li>
+			<li>SoulColor_LiuGuang_1</li>
+			<li>SoulColor_LiuGuang_2</li>
+			<li>SoulColor_LiuGuang_3</li>
+			<li>SoulColor_LiuGuang_4</li>
+		</ZhenNodes>
+		<ZhenShapes>
+			<li Name="Trận pháp ánh sáng màu sắc"> 
+				<ShapeInfo>10|9|0|SoulColor_QiCaiLiuGuangZhen|11|10|2|SoulColor_LiuGuang_3|11|9|0|SoulColor_LiuGuang_4|9|9|5|SoulColor_LiuGuang_1|9|8|0|SoulColor_LiuGuang_2</ShapeInfo>
+				<Descript>Kế thừa của thung lũng lưu ly đầy màu sắc, các vòng tròn đầy màu sắc bao quanh thế giới。</Descript>
+			</li>
+		</ZhenShapes>
+	</Esoterica>
+
+	<Esoterica Name="SoulColor_LingRockMake">
+		<DisplayName>Luyện Khí</DisplayName>
+		<Icon>res/Sprs/ui/icon_lingjshi01</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>3</Difficulty>
+		<GLevel>Dan1</GLevel>
+		<Element>None</Element>
+		<EffectDesc>[size=14][color=#D06508]Nhận được Thần Thông: Luyện Linh Thạch\nNhận được Thần Thông: Luyện Linh Tinh[/color][/size]</EffectDesc>
+		<Magics>
+			<li>LingStoneMake</li>
+			<li>LingCrystalMake</li>
+		</Magics>
+	</Esoterica>
+
+	<Esoterica Name="SoulColor_LingLongFenXinShu1">
+		<DisplayName>Tâm Hồn Linh Mẫn</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>3</Difficulty>
+		<Desc>Phân Thần Tinh Tế - Tâm Hồn Linh Mẫn</Desc>
+		<GLevel>Dan1</GLevel>
+		<Element>Shui</Element>
+		<Type>Gong</Type>
+		<EffectDesc>[size=14][color=#D06508]Tăng số lượng Pháp Bảo thêm 1 
+Giảm Thành tựu 30[/color][/size]</EffectDesc>
+		<Modifier>SoulColor_LingLongFenXinShu1</Modifier>
+	</Esoterica>
+	
+	<Esoterica Name="SoulColor_LingLongFenXinShu2">
+		<DisplayName>Tâm Hồn Trường Cửu</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>4</Difficulty>
+		<Desc>Phân Thần Tinh Tế - Tâm Hồn Trường Cửu</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>Shui</Element>
+		<Type>Gong</Type>
+		<EffectDesc>[size=14][color=#D06508]Tăng số lượng Pháp Bảo thêm 1 
+Giảm Thành tựu 40[/color][/size]</EffectDesc>
+		<Modifier>SoulColor_LingLongFenXinShu2</Modifier>
+	</Esoterica>
+	
+	<Esoterica Name="SoulColor_LingLongFenXinShu3">
+		<DisplayName>Tâm Hồn Tinh Xảo</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>5</Difficulty>
+		<Desc>Phân Thần Tinh Tế - Tâm Hồn Tinh Xảo</Desc>
+		<GLevel>God</GLevel>
+		<Element>Shui</Element>
+		<Type>Gong</Type>
+		<EffectDesc>[size=14][color=#D06508]Tăng số lượng Pháp Bảo thêm 2 
+Giảm Thành tựu 50[/color][/size]</EffectDesc>
+		<Modifier>SoulColor_LingLongFenXinShu3</Modifier>
+	</Esoterica>
+	
+	<Esoterica Name="SoulColor_ShengSiLu">
+		<DisplayName>Sổ Sinh Tử</DisplayName>
+		<Icon>res/Sprs/ui/icon_zhandoufashu</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>1</Difficulty>
+		<Desc>Một bí kíp ghi lại các nguyên tắc về tuổi thọ và sự chuyển hóa sinh tử. Nghiên cứu cuốn này có thể tăng tuổi thọ và tăng tốc độ hồi phục Khí。</Desc>
+		<GLevel>Dan1</GLevel>
+		<Element>Shui</Element>
+		<Type>Gong</Type>
+		<EffectDesc>[size=14][color=#D06508]Tăng tuổi thọ 
+Tăng Tốc độ Hồi phục Khí[/color][/size][/color][/size]</EffectDesc>
+		<Modifier>SoulColor_ShengSiLu</Modifier>
+	</Esoterica>
+	
+	<Esoterica Name="SoulColor_LunHuiJing">
+		<DisplayName>Kinh Luân Hồi</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>5</Difficulty>
+		<Desc>Bí pháp truyền từ Địa phủ là nền tảng cốt lõi của chu kỳ trường thọ. Tu luyện pháp này có thể tăng căn bản giá trị Khí tối đa。</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>Shui</Element>
+		<Type>Gong</Type>
+		<EffectDesc>[size=14][color=#D06508]Tăng căn bản Khí tối đa[/color][/size]</EffectDesc>
+		<Modifier>Gong9_Esoterica_6</Modifier>	
+	</Esoterica>
+	
+	<Esoterica Name="SoulColor_GuLingLengHuo">
+		<DisplayName>Cốt Linh Lãnh Hỏa</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>5</Difficulty>
+		<Desc>Ngọn lửa được truyền lại của thung lũng lưu ly đầy màu sắc, dị hỏa kết hợp cực lạnh và cực nóng chỉ có thể gặp ở những nơi cực lạnh và âm u khi mặt trời và mặt trăng luân phiên nhau mỗi trăm năm。</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>Shui</Element>
+		<Type>Gong</Type>
+		<EffectDesc>[size=14][color=#D06508]Tăng sức mạnh lá chắn 
+Tăng đáng kể tốc độ hồi phục sinh lực 
+Tăng đáng kể tốc độ luyện đan 
+Tăng đáng kể tỷ lệ thành công luyện đan 
+Tăng đáng kể sản lượng luyện đan 
+Tăng đáng kể khả năng thích ứng nhiệt độ[/color][/size]</EffectDesc>
+		<Modifier>SoulColor_GuLingLengHuo</Modifier>
+	</Esoterica>
+
+	<Esoterica Name="SoulColor_KongShuiShu">
+		<DisplayName>Thuật Điều Khiển Nước</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>5</Difficulty>
+		<Desc>Quyết pháp của thung lũng lưu ly đầy màu sắc quyết định bởi luật điều khiển nước, và ái lực của nó đối với hệ Thủy đã tăng lên để đạt được hiệu quả công và thủ。</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>Shui</Element>
+		<Type>Gong</Type>
+		<EffectDesc>[size=14][color=#D06508]Tăng đáng kể sức mạnh lá chắn 
+Tăng đáng kể Tốc độ Hồi phục Khí 
+Tăng đáng kể ma lực 
+Tăng đáng kể tốc độ hồi phục Khí của Pháp Bảo[/color][/size]</EffectDesc>
+		<Modifier>SoulColor_KongShuiShu</Modifier>
+	</Esoterica>
+
+	<Esoterica Name="SoulColor_LunHuiLianQiShu">
+		<DisplayName>Thuật Luyện Khí Luân Hồi</DisplayName>
+		<Icon>res/Sprs/ui/icon_shentong</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>5</Difficulty>
+		<Desc>Phương pháp luyện khí luân hồi trong Sổ sinh tử。</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>Mu</Element>
+		<Type>Refining</Type>
+		<EffectDesc>[size=14][color=#D06508]Tăng đáng kể tốc độ luyện khí 
+Cải thiện đáng kể tỷ lệ thành công luyện khí 
+Cải thiện đáng kể cấp độ luyện khí 
+Cải thiện đáng kể chất lượng luyện khí 
+Tăng đáng kể cơ hội luyện ra Pháp Bảo[/color][/size]</EffectDesc>
+		<Modifier>SoulColor_LunHuiLianQiShu</Modifier>
+	</Esoterica>
+	
+	<Esoterica Name="SoulColor_ShuiYuanShen">
+		<DisplayName>Thủy Nguyên Thần</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>7</Difficulty>
+		<Desc>Ngưng tụ Thủy Thần, tăng sức hấp dẫn, tăng Tốc độ Khí, và sử dụng Thủy đạo làm hướng dẫn để phân hóa ra một Thủy Thần Phân Thân。</Desc>
+		<GLevel>God</GLevel>
+		<Element>Shui</Element>
+		<Type>Gong</Type>
+		<GodSoulCount>1</GodSoulCount>
+		<EffectDesc>[size=14][color=#D06508]Tăng Sức Hấp Dẫn 2 điểm 
+Tăng Tốc độ Hồi phục Khí 
+Thêm một Nguyên Thần Phân Thân[/color][/size]</EffectDesc>
+		<Modifier>SoulColor_ShuiYuanShen</Modifier>	
+	</Esoterica>
+	
+	<Esoterica Name="SoulColor_ShengMingYuanShen">
+		<DisplayName>Nguyên Thần Sinh Mệnh</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>10</Difficulty>
+		<Desc>Ngưng tụ Nguyên Thần Sinh Mệnh tăng cường căn cốt. Tăng đáng kể tuổi thọ và có thể được dẫn dắt bởi Đạo Sinh Mệnh để ngưng tụ một Nguyên Thần Phân Thân。</Desc>
+		<GLevel>God</GLevel>
+		<Element>Shui</Element>
+		<Type>Gong</Type>
+		<GodSoulCount>1</GodSoulCount>
+		<EffectDesc>[size=14][color=#D06508]Tăng căn cốt 2 điểm 
+Tăng đáng kể tuổi thọ 
+Cải thiện chất lượng luyện khí cụ 
+Tăng đáng kể cơ hội luyện Pháp Bảo 
+Cải thiện sản lượng luyện đan 
+Thêm một Nguyên Thần Phân Thân 
+Học được pháp thuật: Tiếng Gọi Sinh Mệnh\n[/color][/size]</EffectDesc>
+		<Modifier>SoulColor_ShengMingYuanShen</Modifier>
+		<Magics>
+			<li>SoulColor_Magic_3</li>
+		</Magics>
+	</Esoterica>
+	
+</List></Esotericas>

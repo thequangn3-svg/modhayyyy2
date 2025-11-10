@@ -1,0 +1,16 @@
+{
+"Name":"Ngôi Sao Ma Thuật",
+"DisplayName":"3 Linh Hồn Màu Sắc",
+"GameVersion":1.0,
+"Version":1.36,
+"Desc":"[Tác giả]\r\n    Beathoven\r\n[Giới thiệu]\r\nTất cả công lao thuộc về Tác giả gốc https://steamcommunity.com/sharedfiles/filedetails/?id=1882497874\n\n[Tác giả]\nSoulColor\n\nThêm vào\n- Pháp thuật Sơ cấp\n- Tiết lộ toàn bộ bản đồ trong cài đặt luân hồi\n- Vòng Trận Pháp để chế tạo Kiếm Thu Hút Khí, một viên thuốc trạng thái đặc biệt và Vải Linh Hồn\n- Vòng Trận Pháp cũng chứa các chức năng đặc biệt.\n- Lư Hương điều chỉnh nhiệt độ (đặt nhiều hơn 1 cái với cài đặt khác nhau sẽ gây ra lỗi)\n- Biến đổi địa hình\n- Vị trí bản đồ để thu thập tài nguyên\n\n*Đã thêm tùy chọn tại Vòng Trận Pháp để tạo ra Núi Đầy Màu Sắc cho những người kích hoạt mod giữa chừng*.",
+"Author":"SoulColor",
+"UIPackage":"UI/SoulColor",
+"ID":"2324186054",
+"Flag":38860680,
+"Tags":["Luân hồi","Công pháp","Tiên dược","Xây dựng","Chức năng","Khả năng sử dụng","Tích hợp","Loại trừ Thiên giới","Không phải tiếng Trung","Không phải tiếng Trung"],
+"IncreasedDesc":"Dịch sang tiếng Anh\n1.01 Đã sửa lỗi chức năng Vòng Trận Pháp.\n1.1 Đã sửa lỗi Xuất hiện Sự kiện.\n1.11 Điều chỉnh dịch thuật Pháp thuật nhỏ\n1.12 Đã hợp nhất biến đổi địa hình và các tòa nhà thành 1 tab để rõ ràng hơn\n1.13 Đã thay đổi màu Khối Đá Linh Hồn Lửa\n1.2 Đã sửa lỗi kiếm thu hút khí với cơ sở khối linh thạch không thu thập khí\n1.25 Đã điều chỉnh chỉ số thu thập khí cho các khối đá\n1.3 Đã thêm tùy chọn để kích hoạt vị trí Núi Đầy Màu Sắc (CM)\n1.35 Đã vô hiệu hóa Vải Ảo Ảnh, đã sửa một số lỗi ngữ pháp\n1.36 Tiếp tục Dịch thuật Pháp thuật",
+"IsInsideCreat":false,
+"Previews":[],
+"ParentModInfo":null
+}

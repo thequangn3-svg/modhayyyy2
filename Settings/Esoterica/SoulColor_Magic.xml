@@ -1,0 +1,43 @@
+<Esotericas><List>
+
+<Esoterica Name="Magic_LingStoneMake_1">
+<DisplayName>Thuật Luyện Linh Thạch</DisplayName>
+<Icon>res/Sprs/ui/icon_lingjshi01</Icon>
+<StarLevel>0</StarLevel>
+<Difficulty>2</Difficulty>
+<GLevel>Qi</GLevel>
+<Element>None</Element>
+
+<EffectDesc>[size=14][color=#D06508] Nhận được thần thông: luyện linh thạch\nngưng kết linh khí thành linh thạch. [/color][/size]</EffectDesc>
+<Magics>
+<li>SoulColor_Magic_1</li>
+</Magics>
+</Esoterica>
+<Esoterica Name="Magic_LingCrystalMake_1">
+<DisplayName>Thuật Luyện Linh Tinh</DisplayName>
+<Icon>res/Sprs/ui/icon_lingjing01</Icon>
+<StarLevel>1</StarLevel>
+<Difficulty>5</Difficulty>
+<GLevel>Qi</GLevel>
+<Element>None</Element>
+
+<EffectDesc>[size=14][color=#D06508] Nhận được thần thông: luyện linh tinh\nngưng kết Khí thành linh tinh. [/color][/size]</EffectDesc>
+<Magics>
+<li>SoulColor_Magic_2</li>
+</Magics>
+</Esoterica>
+
+<Esoterica Name="Magic_MakePuppet">
+<DisplayName>Khống Chế Linh Hồn</DisplayName>
+<Icon>res/Sprs/ui/icon_souhun01</Icon>
+<StarLevel>1</StarLevel>
+<Difficulty>3</Difficulty>
+<GLevel>Qi</GLevel>
+<Element>None</Element>
+<EffectDesc>[size=14][color=#D06508]Học Thần Thông: Khống Chế Linh Hồn\nSử dụng trên thi thể người chết để đánh thức nó. Thi thể được đánh thức có thể thực hiện lao động chân tay đơn giản, chất lượng liên quan đến trạng thái tu luyện khi còn sống.[/color][/size]</EffectDesc>
+<Magics>
+<li>MakePuppet</li>
+</Magics>
+</Esoterica>
+
+</List></Esotericas>

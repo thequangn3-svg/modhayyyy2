@@ -1,0 +1,14 @@
+<ModifierDefs><List>
+
+<Modifier Name="SoulColor_TXD" Type="Normal">
+<DisplayName>Thiên Tâm Đan</DisplayName>
+<Desc>Cải thiện giá trị cơ bản của tâm trạng và trạng thái tinh thần là 200. </Desc>
+<MaxStack>1</MaxStack>
+<Duration>-1</Duration>
+<Display>1</Display>
+<Sync>1</Sync>
+<Properties>
+<li Name="BaseEmotionAddV" AddV="200"/><li Name="MindStateBaseValue" AddV="200"/></Properties>
+</Modifier>
+
+</List></ModifierDefs>

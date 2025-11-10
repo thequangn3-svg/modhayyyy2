@@ -1,0 +1,28 @@
+<ThingDefs><List><ThingDef Type="Building" Name="Shenkeng"><TexPath>res/Sprs/building/building_bonfire1b</TexPath><TexScale>1</TexScale><ThingName>Cái Hố Thần Kỳ</ThingName><Desc>Chỉ là một cái hố thần kỳ.</Desc><Data>[0,4,0],
+		[4,3,4],
+		[0,4,0]
+		</Data>
+		<WorkOffset><li Index="0"  X="-0.05" Y="-0.16" Ang="180"/>
+			<li Index="1"  X="0.2" Y="0" Ang="90"/>
+			<li Index="2"  X="-0.2" Y="0" Ang="-90"/>
+			<li Index="3"  X="0" Y="0.45" Ang="1"/>
+		</WorkOffset>
+	</Collider>
+	<Building><ShowFree>1</ShowFree><NoFengshui>0</NoFengshui><NoFight>1</NoFight><WorkAnimation>ketou</WorkAnimation><BeMade>
+			<WorkToMake>30</WorkToMake><Quality>12</Quality><StuffCategories><Stuff name = "MetalBlock"/>
+				<Stuff name = "WoodBlock"/>
+				<Stuff name = "RockBlock"/>
+			</StuffCategories>
+		</BeMade>
+		<ProducePriority>1</ProducePriority>
+		<ProduceKind>Handwork</ProduceKind>
+		<Produces>
+			<Produce>
+				<ThingDef>Item_WeaponWoodBow</ThingDef>
+				<Display>Cung Gỗ</Display>
+				<Count>1</Count>
+			</Produce>
+		</Produces>
+	</Building>
+	</ThingDef>
+</List></ThingDefs>

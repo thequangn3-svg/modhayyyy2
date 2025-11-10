@@ -1,0 +1,52 @@
+<Experiences><List>
+
+	<Experience Name="SoulColor_QuanNengRenCai">
+		<DisplayName>Thiên Tài Toàn Năng</DisplayName>
+		<Desc>Thuộc tính nhân vật đầy đủ.[/size]</Desc>
+		<Point>0</Point><Recommend>1</Recommend><ModifierDef>
+			<BaseFive>10,10,10,10,10</BaseFive><Skills>
+				<li Name="DouFa" Level="50"/><li Name="DanQi" Level="50"/><li Name="Fabao" Level="50"/><li Name="FightSkill" Level="50"/><li Name="Barrier" Level="50"/><li Name="Zhen" Level="50"/><li Name="Fight" Level="110"/><li Name="Qi" Level="110"/><li Name="SocialContact" Level="110"/><li Name="Medicine" Level="110"/><li Name="Cooking" Level="110"/><li Name="Building" Level="110"/><li Name="Farming" Level="110"/><li Name="Mining" Level="110"/><li Name="Art" Level="110"/><li Name="Manual" Level="110"/></Skills>
+			<Properties>
+				<li Name="PotentialOfBasepracticeAddValue" AddV="1.5"/>
+			</Properties>
+		</ModifierDef>
+		<Gongs>
+		</Gongs>
+		<Esoterics>
+		</Esoterics>
+		<Equips>
+		</Equips>	
+		<Items>
+		</Items>
+	</Experience>
+	
+	<Experience Name="SoulColor_Map">
+		<DisplayName>Tiết Lộ Toàn Bộ Bản Đồ</DisplayName>
+		<Desc>[size=14][color=#D06508]Loại bỏ Sương Mù Chiến Tranh[/color][/size]</Desc>
+		<Point>0</Point>
+		<Recommend>1</Recommend>
+		<ModifierDef>
+			<NoFog>1</NoFog>
+		</ModifierDef>
+	</Experience>
+	
+	<Experience Name="SoulColor_1">
+		<DisplayName>Truyền Thừa Sắc Màu</DisplayName>
+		<Desc>Trước khi gia nhập Thái Ất Môn, ngươi đã vô tình có được truyền thừa "Tâm Pháp Ba Màu", vì vậy những năm nay ngươi luôn sợ hãi và không dám thu hút sự chú ý của bất kỳ ai.n\n\ [size=14]Mở khóa Pháp thuật：[color=#D06508]《Tâm Pháp Ba Màu》[/color]n\nCông pháp này dễ dàng lúc ban đầu. Đề xuất cho Người mới bắt đầu.[/size]</Desc>
+		<Point>5</Point><Recommend>1</Recommend><Properties>
+				</Properties>
+		<Gongs>
+			<li>SoulColor_1</li></Gongs>
+		<ModifierDef>
+			<Skills>
+				</Skills>
+		</ModifierDef>
+		<Esoterics>
+		</Esoterics>
+		<Equips>
+		</Equips>	
+		<Items>
+		</Items>
+	</Experience>
+	
+</List></Experiences>

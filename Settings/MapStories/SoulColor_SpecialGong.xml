@@ -1,0 +1,294 @@
+<Stories><List>
+
+<Story Name="SoulColor_gong_1" Parent="BaseFillingStory">
+<DisplayName>Chính phái hiện diện</DisplayName>
+<Desc>[NAME] đến [PLACE] và phát hiện ra nơi này là Đạo thống kế thừa của "Cổ Kinh Lưu Ly Màu Sắc". Sự kế thừa được bao quanh bởi một trận pháp cổ tiên, dường như là một phong ấn do cổ tiên đặt ra để chọn ra những người kế thừa Đạo thống phù hợp. Điện quang lưu chuyển trong trận pháp, dường như có đại thần thông ẩn chứa. </Desc>
+<Selections>
+<li>
+<Display>Cưỡng chế đoạt lấy</Display>
+<Condition>
+me:GetGLevel() >= 10 and me:RandomInt(1, 3) == 1
+</Condition>
+<Tip>Cảnh giới Tu luyện và Vận may</Tip>
+<OKResult>
+me:AddMsg(XT("[NAME] vận chuyển nguyên thần, dùng tu vi cường hãn cưỡng chế phá vỡ ma trận, và đoạt được truyền thừa."));me:AddSchoolScore(1,200);story:FinishSecret();me : DropAwardItem("Item_Dan_TreeEXP", 1);me:UnLockGong("SoulColor_1");
+</OKResult>
+<NOResult>
+if me:GetGLevel() >= 10 then
+me:AddMsg(XT("[NAME] vận chuyển nguyên thần, dùng tu vi cường hãn cưỡng chế phá vỡ ma trận, nhưng có vẻ cơ hội kém một chút: uy lực phản phệ của ma trận lan đến chính truyền thừa và phá hủy nó, [NAME] thầm thở dài, đành phải rời đi."));me:AddSchoolScore(1,100);story:FinishSecret();
+else
+me:AddMsg(XT("[NAME] cố gắng cưỡng chế phá vỡ trận pháp, nhưng sức không đủ, bị phản phệ của trận pháp làm trọng thương, trở thành trò cười của giới tu luyện."));me:AddSchoolScore(1 ,- 300);me:AddDamgeFromCache(story.DamageCache,4);story:FinishSecret();
+end;
+</NOResult>
+</li>
+<li>
+<Display>Chấp nhận truyền thừa</Display>
+<OKResult>
+if me:GetMatchingWithGong("SoulColor_1") >= 1 then
+me:AddMsg(XT("[NAME] bước tới chấp nhận sự khảo nghiệm của trận pháp, vô cùng phù hợp với Đạo thống này, và thành công chấp nhận sự truyền thừa của Đạo thống."));me:DropAwardItem("Item_Dan_TreeEXP", 1);me:UnLockGong ("SoulColor_1");story:FinishSecret();
+else
+me:AddMsg(XT("[NAME] bước tới chấp nhận sự khảo nghiệm của trận pháp, nhưng tiếc là cuối cùng lại không thể vượt qua, đành bất đắc dĩ rời đi"));
+end
+</OKResult>
+</li>
+<li>
+<Display>Rời đi</Display>
+<OKResult>
+me:AddMsg(XT("[NAME] suy nghĩ một chút, quyết định không mạo hiểm nữa, quay người rời đi."));
+</OKResult>
+</li>
+</Selections>
+</Story>
+
+<Story Name="SoulColor_MoFaZhen" Parent="BaseFillingStory">
+<DisplayName>Vòng Trận Pháp</DisplayName>
+<Desc>[NAME] bật Vòng Trận Pháp. </Desc>
+<Selections>
+<li>
+<Display>Luyện Đan</Display>
+<OKResult>
+local xWindow = GameMain:GetMod("Windows"):GetWindow("MoFaZhenWindow");
+local npc = me.npcObj;
+local it = story:GetBindThing();
+  xWindow:Hide();
+xWindow:SetUpData(npc,npc.Equip,it);
+xWindow:Show();
+</OKResult>
+</li>
+<li>
+<Display>Tế Thiên</Display>
+<OKResult>me:TriggerStory("SoulColor_JiTianShu");</OKResult>
+</li>
+<li>
+<Display>Chỉ điểm Tiên Duyên</Display>
+<OKResult>me:TriggerStory("SoulColor_DianHuaXianYuan");</OKResult>
+</li>
+<li>
+<Display>Kế thừa vị trí Núi Đầy Màu Sắc</Display>
+<OKResult>me:TriggerStory("SoulColor_CM");</OKResult>
+</li>
+<li>
+<Display>Đóng Vòng Trận Pháp</Display>
+<OKResult>
+</OKResult>
+</li>
+</Selections>
+</Story>
+
+<Story Name="SoulColor_CM" Parent="BaseFillingStory">
+<DisplayName>Chỉ điểm Núi Đầy Màu Sắc</DisplayName>
+<Desc>[NAME] ngồi thiền trong Vòng Trận Pháp thu được vị trí Núi Đầy Màu Sắc. </Desc>
+<Kind>Join</Kind>
+<Selections>
+<li>
+<Display>Kế thừa</Display>
+<OKResult>
+<![CDATA[	
+				
+				me:AddMsg(XT("[NAME] đột nhiên có linh cảm và nhớ ra vị tríâ));
+				me:UnLockPlace("SoulColor_qcs");
+				story:FinishSecret(); 
+				]]>
+</OKResult>
+</li>
+<li>
+<Display>Quên đi</Display>
+<OKResult>me:TriggerStory("SoulColor_MoFaZhen");</OKResult>
+</li>
+</Selections>
+</Story>
+
+
+<Story Name="SoulColor_DianHuaXianYuan" Parent="BaseFillingStory">
+<DisplayName>Chỉ điểm Tiên Duyên</DisplayName>
+<Desc>[NAME] tìm thấy một người có thiên phú lớn gần đó thông qua Vòng Trận Pháp. Nếu muốn dùng thần thông, bùa chú lên phàm nhân này. Cần tiêu hao 1 triệu Linh Khí, phàm nhân này sẽ đến tông môn sớm nhất có thể sau khi thi triển. </Desc>
+<Kind>Join</Kind>
+<Selections>
+<li>
+<Display>Thi triển</Display>
+<OKResult>
+local npc = me.npcObj;
+local it = story:GetBindThing();
+if npc.LingV + it.LingV >= 1000000 then
+if npc.LingV >= 1000000 then
+npc:AddLing(-1000000);
+local nN = me:RandomInt(5,15)
+me:AddJoiners(1,nN,0,3,3,3,3,3);
+else
+it:AddLing(npc.LingV-1000000);
+npc:AddLing(-npc.LingV);
+local nN = me:RandomInt(5,15)
+me:AddJoiners(1,nN,0,3,3,3,3,3);
+end
+else
+world: ShowMsgBox("Linh Khí của Nhân Vật + Linh Khí của Vòng Trận Pháp dưới 1 triệu Khí");
+end
+</OKResult>
+</li>
+<li>
+<Display>Quên đi</Display>
+<OKResult>me:TriggerStory("SoulColor_MoFaZhen");</OKResult>
+</li>
+</Selections>
+</Story>
+
+<Story Name="SoulColor_JiTianShu" Parent="BaseFillingStory">
+<DisplayName>Tế Thiên</DisplayName>
+<Desc>Vui lòng chọn thời tiết bạn muốn cầu nguyện. Việc sử dụng Thuật Tế Thiên cần 100,000 Khí. </Desc>
+<Kind>HighFind</Kind>
+<Selections>
+<li>
+<Display>Trời Nắng</Display>
+<OKResult>
+local npc = me.npcObj;
+local it = story:GetBindThing();
+if npc.LingV + it.LingV >= 100000 then
+if npc.LingV >= 100000 then
+npc:AddLing(-100000);
+GameMain:GetMod("BuildModeHelper"):ChangeWeather("SunnyDay")
+world: ShowMsgBox("Thời tiết đã thay đổi");
+else
+it:AddLing(npc.LingV-100000);
+npc:AddLing(-npc.LingV);
+GameMain:GetMod("BuildModeHelper"):ChangeWeather("SunnyDay")
+world: ShowMsgBox("Thời tiết đã thay đổi");
+end
+else
+world: ShowMsgBox("Linh Khí của Nhân Vật + Linh Khí của Vòng Trận Pháp dưới 100,000 Khí");
+end
+</OKResult>
+</li>
+<li>
+<Display>Trời Mây</Display>
+<OKResult>
+local npc = me.npcObj;
+local it = story:GetBindThing();
+if npc.LingV + it.LingV >= 100000 then
+if npc.LingV >= 100000 then
+npc:AddLing(-100000);
+GameMain:GetMod("BuildModeHelper"):ChangeWeather("Overcast")
+world: ShowMsgBox("Thời tiết đã thay đổi");
+else
+it:AddLing(npc.LingV-100000);
+npc:AddLing(-npc.LingV);
+GameMain:GetMod("BuildModeHelper"):ChangeWeather("Overcast")
+world: ShowMsgBox("Thời tiết đã thay đổi");
+end
+else
+world: ShowMsgBox("Linh Khí của Nhân Vật + Linh Khí của Vòng Trận Pháp dưới 100,000 Khí");
+end
+</OKResult>
+</li>
+<li>
+<Display>Mưa/Tuyết Nhẹ</Display>
+<OKResult>
+local npc = me.npcObj;
+local it = story:GetBindThing();
+if npc.LingV + it.LingV >= 100000 then
+if npc.LingV >= 100000 then
+npc:AddLing(-100000);
+GameMain:GetMod("BuildModeHelper"):ChangeWeather("LightRain")
+world: ShowMsgBox("Thời tiết đã thay đổi");
+else
+it:AddLing(npc.LingV-100000);
+npc:AddLing(-npc.LingV);
+GameMain:GetMod("BuildModeHelper"):ChangeWeather("LightRain")
+world: ShowMsgBox("Thời tiết đã thay đổi");
+end
+else
+world: ShowMsgBox("Linh Khí của Nhân Vật + Linh Khí của Vòng Trận Pháp dưới 100,000 Khí");
+end
+</OKResult>
+</li>
+<li>
+<Display>Mưa/Tuyết Lớn</Display>
+<OKResult>
+local npc = me.npcObj;
+local it = story:GetBindThing();
+if npc.LingV + it.LingV >= 100000 then
+if npc.LingV >= 100000 then
+npc:AddLing(-100000);
+GameMain:GetMod("BuildModeHelper"):ChangeWeather("HeavyRain")
+world: ShowMsgBox("Thời tiết đã thay đổi");
+else
+it:AddLing(npc.LingV-100000);
+npc:AddLing(-npc.LingV);
+GameMain:GetMod("BuildModeHelper"):ChangeWeather("HeavyRain")
+world: ShowMsgBox("Thời tiết đã thay đổi");
+end
+else
+world: ShowMsgBox("Linh Khí của Nhân Vật + Linh Khí của Vòng Trận Pháp dưới 100,000 Khí");
+end
+</OKResult>
+</li>
+<li>
+<Display>Sương Mù</Display>
+<OKResult>
+local npc = me.npcObj;
+local it = story:GetBindThing();
+if npc.LingV + it.LingV >= 100000 then
+if npc.LingV >= 100000 then
+npc:AddLing(-100000);
+GameMain:GetMod("BuildModeHelper"):ChangeWeather("DenseFog")
+world: ShowMsgBox("Thời tiết đã thay đổi");
+else
+it:AddLing(npc.LingV-100000);
+npc:AddLing(-npc.LingV);
+GameMain:GetMod("BuildModeHelper"):ChangeWeather("DenseFog")
+world: ShowMsgBox("Thời tiết đã thay đổi");
+end
+else
+world: ShowMsgBox("Linh Khí của Nhân Vật + Linh Khí của Vòng Trận Pháp dưới 100,000 Khí");
+end
+</OKResult>
+</li>
+<li>
+<Display>Bão Cát</Display>
+<OKResult>
+local npc = me.npcObj;
+local it = story:GetBindThing();
+if npc.LingV + it.LingV >= 100000 then
+if npc.LingV >= 100000 then
+npc:AddLing(-100000);
+GameMain:GetMod("BuildModeHelper"):ChangeWeather("DustStorm")
+world: ShowMsgBox("Thời tiết đã thay đổi");
+else
+it:AddLing(npc.LingV-100000);
+npc:AddLing(-npc.LingV);
+GameMain:GetMod("BuildModeHelper"):ChangeWeather("DustStorm")
+world: ShowMsgBox("Thời tiết đã thay đổi");
+end
+else
+world: ShowMsgBox("Linh Khí của Nhân Vật + Linh Khí của Vòng Trận Pháp dưới 100,000 Khí");
+end
+</OKResult>
+</li>
+<li>
+<Display>Bùng Nổ Khí</Display>
+<OKResult>
+local npc = me.npcObj;
+local it = story:GetBindThing();
+if npc.LingV + it.LingV >= 100000 then
+if npc.LingV >= 100000 then
+npc:AddLing(-100000);
+GameMain:GetMod("BuildModeHelper"):ChangeWeather("LingUpWave")
+world: ShowMsgBox("Thời tiết đã thay đổi");
+else
+it:AddLing(npc.LingV-100000);
+npc:AddLing(-npc.LingV);
+GameMain:GetMod("BuildModeHelper"):ChangeWeather("LingUpWave")
+world: ShowMsgBox("Thời tiết đã thay đổi");
+end
+else
+world: ShowMsgBox("Linh Khí của Nhân Vật + Linh Khí của Vòng Trận Pháp dưới 100,000 Khí");
+end
+</OKResult>
+</li>
+<li>
+<Display>Quên đi</Display>
+<OKResult>me:TriggerStory("SoulColor_MoFaZhen");</OKResult>
+</li>
+</Selections>
+</Story>
+
+</List></Stories>
